@@ -97,7 +97,7 @@ Simplifying radicals occupies the same position in the order of operations as co
     </ol></p></statement></exercise>
 
 <note><p>We can use the calculator to find cube roots as follows. Press the MATH  key to get a menu of options. Option 4 is labeled  <m>\sqrt[3]{~~}</m>;  this is the cube root key. To find the cube root of, say, 15.625, we key in
-    <m>\qquad\qquad</m> <kbd>MATH</kbd> <kbd>4</kbd> <m>15.625</m> <kbd name="right-paren"/> <kbd>ENTER</kbd>
+     <m>~~</m><kbd>MATH</kbd> <kbd>4</kbd> <m>15.625</m> <kbd name="right-paren"/> <kbd>ENTER</kbd>
 and the calculator returns the result, 2.5. Thus, <m>\sqrt[3]{15.625} = 2.5</m>. You can check this result by verifying that <m>~2.5^3=15.625</m>.</p></note>
 </subsection>
 
